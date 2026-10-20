@@ -1,7 +1,7 @@
 {
   "name": "Songs",
   "short_name": "Songs",
-  "start_url": "/SPOTIFY/spotify.html",
+  "start_url": "/SPOTIFY",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
